@@ -10,6 +10,7 @@ import modsRouter from '../features/mods/mods.route.js'
 import { createCiRouter } from '../features/mods/ranked-pin-proxy.route.js'
 import { createDiscordBotRouter } from '../features/discord-bot/discord-bot.route.js'
 import { createInternalNakamaRouter } from '../features/nakama/internal.route.js'
+import { createPartnerRouter } from '../features/partner/partner.route.js'
 import r2modmanReleasesRouter from '../features/r2modman-releases/r2modman-releases.route.js'
 import { createContestPageService } from '../features/contests/contest-page.service.js'
 import { createWebsiteContestService } from '../features/contests/website-contest.service.js'
@@ -163,6 +164,7 @@ router.use('/api/r2modman/updates', r2modmanReleasesRouter)
 router.use('/api/webadmin', webadminRouter)
 router.use('/api/deploy', createDeployRouter())
 router.use('/api/ci', createCiRouter())
+router.use('/api/partner', createPartnerRouter())
 router.use('/admin', adminRouter)
 router.use('/internal/nakama', createInternalNakamaRouter())
 router.use('/internal/discord-bot', createDiscordBotRouter())

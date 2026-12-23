@@ -133,6 +133,9 @@ export const env = {
 	// (X-BMP-Internal-Key) on /internal/discord-bot/*. Its own key, so the bot
 	// can't call Nakama's routes. Unset = those routes refuse everything.
 	DISCORD_BOT_API_KEY: optional('DISCORD_BOT_API_KEY', ''),
+	// Shared key a partner site (Team Tour) sends (X-BMP-Internal-Key) on
+	// /api/partner/*. Unset = those routes refuse everything.
+	PARTNER_API_KEY: optional('PARTNER_API_KEY', ''),
 	// Bearer token GitHub Actions send to /api/deploy/* (ADR 0012). Set on the
 	// Official server only. Unset = those routes answer 404.
 	DEPLOY_TOKEN: optional('DEPLOY_TOKEN', ''),
